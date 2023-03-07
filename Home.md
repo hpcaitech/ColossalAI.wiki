@@ -17,11 +17,18 @@ You are new to Colossal-AI. No worry, you can get started with our [documentatio
 You can find the buttons to join our **WeChat/Slack** user community via our [README](https://github.com/hpcaitech/ColossalAI).
 
 
+## 🤖 Design and Implementation
+
+If you are interested in how our features are designed and implemented, you can go to:
+
+- [Project Page and Documentation](https://colossalai.org/): a high-level summary of our feature
+- [Developer Docs](3.-Developer-Docs): more detailed development documentations archived after a feature is accepted
+
 ## 💻 Contributing
 
 All developers should follow the [`Contributing Guideline`](https://github.com/hpcaitech/ColossalAI/blob/main/CONTRIBUTING.md) when making a pull request to the repository. A vibrant community is the core of an open-source project and we welcome any external contribution from the community. 
 
-😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](3.-Developer-Guideline) page and join our developer group.
+😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](2.-Developer-Guideline) page and join our developer group.
 
 
 
