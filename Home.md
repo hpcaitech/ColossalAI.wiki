@@ -14,7 +14,7 @@ You are new to Colossal-AI. No worry, you can get started with our [documentatio
 
 ## 💬 Join Our User Community
 
-You can find the buttons to join our WeChat/Slack user community via our [README](https://github.com/hpcaitech/ColossalAI).
+You can find the buttons to join our **WeChat/Slack** user community via our [README](https://github.com/hpcaitech/ColossalAI).
 
 
 ## 💻 Contributing
