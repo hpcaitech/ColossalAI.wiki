@@ -21,7 +21,7 @@ You can find the buttons to join our WeChat/Slack user community via our [README
 
 All developers should follow the [`Contributing Guideline`](https://github.com/hpcaitech/ColossalAI/blob/main/CONTRIBUTING.md) when making a pull request to the repository. A vibrant community is the core of an open-source project and we welcome any external contribution from the community. 
 
-😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](./4.) page and join our developer group.
+😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](3. Developer Guideline) page and join our developer group.
 
 
 
