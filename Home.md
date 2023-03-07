@@ -26,7 +26,7 @@ If you are interested in how our features are designed and implemented, you can 
 
 ## 💻 Contributing
 
-All developers should follow the [`Contributing Guideline`](https://github.com/hpcaitech/ColossalAI/blob/main/CONTRIBUTING.md) when making a pull request to the repository. A vibrant community is the core of an open-source project and we welcome any external contribution from the community. 
+All developers should follow the [`Developer Guideline`](2.-Developer-Guideline) when making a pull request to the repository. A vibrant community is the core of an open-source project and we welcome any external contribution from the community. 
 
 😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](2.-Developer-Guideline) page and join our developer group.
 
