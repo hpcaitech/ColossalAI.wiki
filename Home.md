@@ -21,8 +21,8 @@ You can find the buttons to join our **WeChat/Slack** user community via our [RE
 
 If you are interested in how our features are designed and implemented, you can go to:
 
-- [Project Page and Documentation](https://colossalai.org/): a high-level summary of our feature
-- [Developer Docs](3.-Developer-Docs): more detailed development documentations archived after a feature is accepted
+- [Project Page and Documentation](https://colossalai.org/): a high-level summary of our feature written for users
+- [Developer Docs](3.-Developer-Docs): more detailed development documentations archived after a feature is accepted written for developers
 
 ## 💻 Contributing
 
