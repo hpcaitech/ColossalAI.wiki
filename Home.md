@@ -22,13 +22,13 @@ You can find the buttons to join our **WeChat/Slack** user community via our [RE
 If you are interested in how our features are designed and implemented, you can go to:
 
 - [Project Page and Documentation](https://colossalai.org/): a high-level summary of our feature written for users
-- [Developer Docs](3.-Developer-Docs): more detailed development documentations archived after a feature is accepted written for developers
+- [Developer Docs](3.-Developer-Docs): more detailed development documentation archived after a feature is accepted and written for developers
 
 ## 💻 Contributing
 
 All developers should follow the [`Developer Guideline`](2.-Developer-Guideline) when making a pull request to the repository. A vibrant community is the core of an open-source project and we welcome any external contribution from the community. 
 
-😃  If you are interested to be a developer for this project, you can go to the [`Developer Guideline`](2.-Developer-Guideline) page and join our developer group.
+😃  If you are interested in being a developer for this project, you can go to the [`Developer Guideline`](2.-Developer-Guideline) page and join our developer group.
 
 
 
